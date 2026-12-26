@@ -1,4 +1,4 @@
-# Installing Nova
+# Installing Nova by CIVAI
 
 This file is for AI assistants setting this server up on a user's behalf.
 
@@ -7,7 +7,7 @@ This file is for AI assistants setting this server up on a user's behalf.
 A hosted remote MCP server. There is nothing to clone, build or run: it is a
 Streamable HTTP endpoint at `https://nova.civai.co/mcp/agents/nova`.
 
-The server exposes 389 tools.
+The server exposes 395 tools.
 
 ## Step 1: get a credential
 
