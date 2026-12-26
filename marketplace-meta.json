@@ -1,7 +1,7 @@
 {
   "repo": "nova-catalog-mcp-plugins-by-nova-civai",
   "github_url": "https://github.com/civai-technologies/nova-catalog-mcp-plugins-by-nova-civai",
-  "plugin_count": 51,
+  "plugin_count": 52,
   "marketplaces": [
     ".cursor-plugin/marketplace.json",
     ".claude-plugin/marketplace.json"
@@ -47,6 +47,7 @@
     "mcp-saas_studio",
     "mcp-slack_android",
     "music-agent",
+    "nova",
     "nova-inbox-agent",
     "openclaw-agent",
     "pdf-agent",
