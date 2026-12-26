@@ -1,4 +1,4 @@
-# Nova
+# Nova by CIVAI
 
 One connector for every Nova feature: agents, chats, leads, outreach, ads, products and payments. Also covers Nova Inbox, content and loops. It lists find_tools, run_tool and the most used tools, and every tool runs by name.
 
@@ -70,7 +70,7 @@ Setting this up on someone's behalf? [`llms-install.md`](./llms-install.md) is w
 
 - **Type:** Streamable HTTP (stateless)
 - **Auth:** OAuth 2.1, or a Nova API key as `Authorization: Bearer` / `X-API-Key`
-- **Tools:** 389
+- **Tools:** 395
 
 ## Tools
 
@@ -101,7 +101,7 @@ Setting this up on someone's behalf? [`llms-install.md`](./llms-install.md) is w
 
 ## About Nova by CIVAI
 
-**Nova by CIVAI** is a platform for running, building, and deploying AI agents. This MCP server exposes **Nova** tools to external MCP hosts without sharing upstream credentials.
+**Nova by CIVAI** is a platform for running, building, and deploying AI agents. This MCP server exposes **Nova by CIVAI** tools to external MCP hosts without sharing upstream credentials.
 
 | | |
 |---|---|
