@@ -1,0 +1,13 @@
+{
+  "name": "nova",
+  "version": "1.0.0",
+  "description": "One connector for every Nova feature: agents, chats, leads, outreach, ads, products and payments. Also covers Nova Inbox, content and loops. It lists find_tools, run_tool and the most used tools, and every tool runs by name.",
+  "mcpServers": {
+    "nova": {
+      "httpUrl": "https://nova.civai.co/mcp/agents/nova",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

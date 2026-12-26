@@ -6,9 +6,21 @@
     "email": "nifemialpine@nova.civai.co",
     "url": "https://nova.civai.co"
   },
-  "description": "Official Nova by CIVAI catalog: 51 remote Streamable HTTP MCP servers for research, documents, spreadsheets, email and messaging, browser automation, code execution, publishing and lead discovery.",
+  "description": "Official Nova by CIVAI catalog: 52 remote Streamable HTTP MCP servers for research, documents, spreadsheets, email and messaging, browser automation, code execution, publishing and lead discovery.",
   "version": "1.0.0",
   "plugins": [
+    {
+      "name": "nova",
+      "source": "./plugins/nova",
+      "description": "One connector for every Nova feature: agents, chats, leads, outreach, ads, products and payments. Also covers Nova Inbox, content and loops. It lists find_tools, run_tool and the most used tools, and every tool runs by name.",
+      "category": "mcp",
+      "tags": [
+        "mcp",
+        "nova-by-civai",
+        "remote-mcp",
+        "streamable-http"
+      ]
+    },
     {
       "name": "blogger-agent-by-nova",
       "source": "./plugins/blogger-agent",

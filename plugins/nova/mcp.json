@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "nova": {
+      "url": "https://nova.civai.co/mcp/agents/nova",
+      "headers": {
+        "Authorization": "Bearer ${NOVA_API_KEY}"
+      }
+    }
+  }
+}
